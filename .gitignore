@@ -24,6 +24,7 @@ template.yaml.bak
 
 # Lambda packaging artifacts
 lambda_package/
+reply_package/
 lambda_send.zip
 *.zip
 
